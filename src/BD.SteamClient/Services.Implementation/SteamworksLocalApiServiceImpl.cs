@@ -270,7 +270,7 @@ sealed class SteamworksLocalApiServiceImpl : ISteamworksLocalApiService
             var file = new SteamRemoteFile(name, length, SteamClient.SteamRemoteStorage.FileExists(name),
                 SteamClient.SteamRemoteStorage.FilePersisted(name), SteamClient.SteamRemoteStorage.GetFileTimestamp(name))
             {
-                SyncPlatforms = (SteamKit2ERemoteStoragePlatform)SteamClient.SteamRemoteStorage.GetSyncPlatforms(name),
+                SyncPlatforms = (int)SteamClient.SteamRemoteStorage.GetSyncPlatforms(name),
             };
             files.Add(file);
         }

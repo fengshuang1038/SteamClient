@@ -6,7 +6,7 @@
 #pragma warning disable SA1211 // Using alias directives should be ordered alphabetically by alias name
 
 #if (WINDOWS || MACCATALYST || MACOS || LINUX) && !(IOS || ANDROID)
-global using SteamKit2;
+// 二改版：已移除 SteamKit2 依赖，此处不再全局引入 SteamKit2 命名空间。
 #endif
 
 #if !PROTOBUF_LIB
@@ -19,12 +19,6 @@ global using SteamUser = BD.SteamClient.Models.SteamUser;
 global using SteamApps = BD.SteamClient.Models.SteamApps;
 #endif
 
-#if (WINDOWS || MACCATALYST || MACOS || LINUX) && !(IOS || ANDROID)
-global using SteamKit2SteamUser = SteamKit2.SteamUser;
-global using SteamKit2SteamApps = SteamKit2.SteamApps;
-
-global using SteamKit2ERemoteStoragePlatform = SteamKit2.ERemoteStoragePlatform;
-#endif
 #if USE_STMCLIENT_LIB
 global using ERemoteStoragePlatform = SAM.API.Types.ERemoteStoragePlatform;
 #endif

@@ -2,8 +2,6 @@
 using Polly;
 using System.IO;
 using ValveKeyValue;
-using static SteamKit2.DepotManifest;
-using static SteamKit2.Internal.CStoreBrowse_GetStoreCategories_Response;
 
 namespace BD.SteamClient.Services.Implementation;
 

@@ -84,7 +84,7 @@
 		<PackageReference Include="AngleSharp" />
 		<PackageReference Include="DynamicData" />
 		<PackageReference Include="ReactiveUI.Reactive" />
-		<PackageReference Include="SteamKit2" />
+		<!-- 二改版：已移除 SteamKit2 依赖（可省约 3.6 MB 打包体积）。 -->
 	</ItemGroup>
 
 	<ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows' OR $([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'macos' OR $([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst' OR $([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == ''">

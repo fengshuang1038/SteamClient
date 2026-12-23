@@ -14,7 +14,11 @@ public class SteamRemoteFile : ReactiveObject
 
 #if (WINDOWS || MACCATALYST || MACOS || LINUX) && !(IOS || ANDROID)
 
-    public SteamKit2ERemoteStoragePlatform SyncPlatforms { get; set; }
+    /// <summary>
+    /// 同步平台标志位。原先使用 SteamKit2 的 <c>ERemoteStoragePlatform</c> 枚举，
+    /// 二改版已移除 SteamKit2 依赖，改用等价的底层整型标志。
+    /// </summary>
+    public int SyncPlatforms { get; set; }
 
 #endif
 
